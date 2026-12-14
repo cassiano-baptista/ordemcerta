@@ -1,0 +1,16 @@
+**/bin/
+**/obj/
+**/TestResults/
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.log
+.dotnet/
+.nuget/
+.artifacts/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
